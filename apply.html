@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Apply — Olanrewaju Sharafa Congo Foundation</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="site-header small">
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><svg width="40" height="40" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#5B2E8A"/><circle cx="34" cy="34" r="10" fill="#FFDE59"/></svg><span class="brand">Olanrewaju Sharafa Congo</span></a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Programs</a>
+      <a href="apply.html" class="active">Apply</a>
+      <a href="contact.html" class="cta">Contact</a>
+    </nav>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero apply-hero">
+    <div class="container">
+      <h1>Application Portal</h1>
+      <p class="subtitle">Choose the pathway that fits your need</p>
+    </div>
+  </section>
+
+  <section class="container content-section">
+    <div class="apply-switch">
+      <button class="tab active" data-target="individual">Individual Applicant</button>
+      <button class="tab" data-target="institutional">Institutional Grant</button>
+    </div>
+
+    <!-- Individual Applicant form -->
+    <div id="individual" class="apply-panel active">
+      <h2>Individual Applicant — Scholarship / Fellowship</h2>
+      <p class="lead">Please complete the form. Required fields are marked.</p>
+      <form id="scholarForm" class="form" data-type="scholarship">
+        <label>Full name <input name="fullname" required></label>
+        <label>Email <input name="email" type="email" required></label>
+        <label>Phone <input name="phone" type="tel"></label>
+        <label>Applying for
+          <select name="program" required>
+            <option>Undergraduate Scholarship</option>
+            <option>Graduate Scholarship</option>
+            <option>Research Fellowship</option>
+          </select>
+        </label>
+        <label>Institution <input name="institution"></label>
+        <label>Statement of purpose (max 800 words) <textarea name="statement" rows="6" required></textarea></label>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Submit Application</button>
+          <button class="btn btn-ghost" type="button" id="downloadScholarBtn">Download as CSV</button>
+        </div>
+
+        <div class="form-note small">You will receive confirmation on successful submission. Attachments can be uploaded after initial form submission via the link provided.</div>
+      </form>
+    </div>
+
+    <!-- Institutional Grant form -->
+    <div id="institutional" class="apply-panel">
+      <h2>Institutional Grant Proposal</h2>
+      <p class="lead">Institutions / NGOs should provide a concise project outline and budget summary.</p>
+      <form id="grantForm" class="form" data-type="grant">
+        <label>Organization name <input name="orgname" required></label>
+        <label>Primary contact name <input name="contact" required></label>
+        <label>Contact email <input name="email" type="email" required></label>
+        <label>Country <input name="country"></label>
+        <label>Project title <input name="project" required></label>
+        <label>Project summary (max 1000 words) <textarea name="summary" rows="6" required></textarea></label>
+        <label>Estimated budget (USD) <input name="budget" type="number" required></label>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Submit Proposal</button>
+          <button class="btn btn-ghost" type="button" id="downloadGrantBtn">Download as CSV</button>
+        </div>
+
+        <div class="form-note small">Proposals are reviewed in quarterly cycles. See timeline in guidelines.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer small">
+  <div class="container footer-grid">
+    <div><strong>Olanrewaju Sharafa Congo Foundation</strong><p class="small">Application portal</p></div>
+    <div><h4>Help</h4><p>applications@oscongo.org</p></div>
+    <div><h4>Follow</h4><div class="socials"><a href="#">FB</a> <a href="#">IG</a></div></div>
+  </div>
+  <div class="container footer-bottom"><small>© <span id="yearApply"></span> OS Congo Foundation</small></div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
